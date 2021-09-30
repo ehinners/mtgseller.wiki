@@ -1,6 +1,9 @@
 - html fragments (includes stylesheet link)
 - change condition to enum
 
+- handle file uploads
+https://spring.io/guides/gs/uploading-files/
+
 - style
 
 catch all potential exceptions
