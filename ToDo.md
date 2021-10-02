@@ -12,8 +12,6 @@ set entity ids to autogenerate/autoincrement (through identity)
 
 evaluate flexibility (generics?)
 
-put labels on all input
-
 give credit to https://www.pinclipart.com/maxpin/bRxbmT/
 
 State Tax
