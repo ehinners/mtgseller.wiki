@@ -10,7 +10,6 @@ catch all potential exceptions
 
 evaluate flexibility (generics?)
 
-have a base "error" page
 put labels on all input
 make sure if admin changes amount in inventory, user is redirected from checkout to alert them of change
 
