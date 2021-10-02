@@ -13,7 +13,6 @@ set entity ids to autogenerate/autoincrement (through identity)
 evaluate flexibility (generics?)
 
 put labels on all input
-make sure if admin changes amount in inventory, user is redirected from checkout to alert them of change
 
 give credit to https://www.pinclipart.com/maxpin/bRxbmT/
 
