@@ -8,6 +8,8 @@ https://spring.io/guides/gs/uploading-files/
 
 catch all potential exceptions
 
+set entity ids to autogenerate/autoincrement (through identity)
+
 evaluate flexibility (generics?)
 
 put labels on all input
